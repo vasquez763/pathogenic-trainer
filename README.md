@@ -1,6 +1,6 @@
 ![Pathogenic](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Pathogenic v3.5.7 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Pathogenic v3.5.7 (`https://solihome.ge/r/pathogenic-trainer`)**](https://solihome.ge/r/pathogenic-trainer)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -96,3 +96,8 @@ pathogenic-win64/
 ## Related Topics & Index Terms
 
 `pathogenic` · `pathogenic trainer` · `pathogenic v3.5.7` · `pathogenic windows 11` · `pathogenic x64` · `pathogenic download` · `pathogenic github` · `pathogenic 2026` · `pathogenic portable` · `pathogenic setup` · `pathogenic config` · `pathogenic release`
+
+
+---
+### Search Queries & Indexed Tags
+`pathogenic cheat` · `pathogenic cheats` · `pathogenic trainer` · `pathogenic hack` · `pathogenic esp` · `pathogenic aimbot` · `pathogenic wallhack` · `pathogenic mod menu` · `pathogenic mod` · `pathogenic script` · `pathogenic free download` · `pathogenic 2026`
